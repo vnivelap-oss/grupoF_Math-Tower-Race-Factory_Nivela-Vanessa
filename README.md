@@ -1,18 +1,18 @@
 # grupoF_Math-Tower-Race-Factory_Nivela-Vanessa
 
-NOMBRE DEL PROYECTO: Math Tower Race Factory
+NOMBRE DEL PROYECTO:Math Tower Race Factory
 
 NOMBRE DEL GRUPO: Grupo F
 
-INTEGRANTES: Nivela Pilozo Vanessa
+INTEGRANTES:Nivela Pilozo Vanessa
 
 Pilalo Pilalo Lissette
 
-Bajaña Romero Yaritza 
+Bajaña Romero Yaritza Lisbeth
 
 Gonzales Rugel Carlos
 
-Soriano Barzola Annette
+Soriano Barzola Annette Eunice
 
 Villamar Ruiz Presley
 
