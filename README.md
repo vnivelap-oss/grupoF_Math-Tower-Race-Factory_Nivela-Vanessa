@@ -8,11 +8,11 @@ INTEGRANTES:Nivela Pilozo Vanessa
 
 Pilalo Pilalo Lissette
 
-Bajaña Romero Yaritza Lisbeth
+Bajaña Romero Yaritza 
 
 Gonzales Rugel Carlos
 
-Soriano Barzola Annette Eunice
+Soriano Barzola Annette 
 
 Villamar Ruiz Presley
 
