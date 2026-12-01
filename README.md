@@ -14,7 +14,7 @@ Gonzales Rugel Carlos.
 
 Soriano Barzola Annette. 
 
-Villamar Ruiz Presley.
+Villamar Ruiz Presley..
 
 INTRODUCCION DEL PROYECTO
 
