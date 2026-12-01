@@ -9,7 +9,7 @@ Nivela Pilozo Vanessa
 
 Pilalo Pilalo Lissette
 
-Bajaña Romero Yaritza
+Bajaña Romero Yaritza.
 
 Gonzales Rugel Carlos
 
