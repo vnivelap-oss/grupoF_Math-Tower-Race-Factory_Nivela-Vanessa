@@ -34,3 +34,4 @@ En ocasiones, los estudiantes consideran las matemáticas difíciles o poco din�
 | RNF-02 | No Funcional | La compatibilidad, el juego debe funcionar en computador, celular y visores de realidad virtual compatibles con Roblox. | Abrir el juego en cada dispositivo y completar una sala. | El juego carga y funciona correctamente en cualquier tipo de dispositivo. |
 
 
+
