@@ -8,7 +8,7 @@ INTEGRANTES: Nivela Pilozo Vanessa
 
 Pilalo Pilalo Lissette
 
-Bajaña Romero Yaritza Lisbeth
+Bajaña Romero Yaritza 
 
 Gonzales Rugel Carlos
 
