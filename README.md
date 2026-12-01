@@ -4,7 +4,8 @@ NOMBRE DEL PROYECTO:Math Tower Race Factory
 
 NOMBRE DEL GRUPO: Grupo F
 
-INTEGRANTES:Nivela Pilozo Vanessa.
+INTEGRANTES:
+Nivela Pilozo Vanessa.
 
 Pilalo Pilalo Lissette.
 
