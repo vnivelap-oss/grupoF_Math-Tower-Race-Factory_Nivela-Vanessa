@@ -33,3 +33,4 @@ En ocasiones, los estudiantes consideran las matemáticas difíciles o poco din�
 | RNF-01 | No Funcional | En usabilidad un estudiante nuevo debe poder entender cómo jugar en menos de 5 minutos, gracias a los mensajes de tutorial mostrados antes de iniciar el juego. | Pedir a 5 estudiantes que no conocen el juego ingresen e intenten jugar por el tutorial de mensajes al inicio del juego. | Al menos 4 de los 5 estudiantes completan el tutorial y resuelven su primer ejercicio sin ayuda en menos de 5 minutos. |
 | RNF-02 | No Funcional | La compatibilidad, el juego debe funcionar en computador, celular y visores de realidad virtual compatibles con Roblox. | Abrir el juego en cada dispositivo y completar una sala. | El juego carga y funciona correctamente en cualquier tipo de dispositivo. |
 
+
